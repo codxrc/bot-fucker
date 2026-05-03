@@ -67,6 +67,18 @@ Built for those who demand more from their tools.
   <a href="https://discord.gg/noxdev"><b>Join the Elite</b></a>
 </p>
 
+---
+
+### 📜 Licensing
+
+This project is licensed under the **NoX Development Custom License**. 
+
+- **No Selling**: This tool must remain 100% free.
+- **Credits**: Mandatory attribution to **NoX Development** for any rebranding.
+- **Liability**: Use at your own risk. NoX is not responsible for any issues.
+
+See the [LICENSE](LICENSE) file for full details.
+
 <p align="center">
   <i>"Building tools that hit different."</i>
 </p>
