@@ -63,8 +63,8 @@ DELAY_LEAVE = 0.40      # Human-like movement delay
 Built for those who demand more from their tools.
 
 <p align="center">
-  <a href="https://noxdev.org"><b>Official Website</b></a> • 
-  <a href="https://discord.gg/noxdev"><b>Join the Elite</b></a>
+  <a href="https://noxdev-hq.github.io"><b>Official Website</b></a> • 
+  <a href="https://discord.gg/8aNvAveuEr"><b>Join the Elite</b></a>
 </p>
 
 ---
