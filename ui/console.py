@@ -1,6 +1,6 @@
 """
 Bot_Fucker — Console UI
-A NoX Development Tool
+Rc Tool
 Logging, progress bars, menus, boxes — all terminal rendering lives here.
 """
 
