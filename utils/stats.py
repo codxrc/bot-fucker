@@ -1,6 +1,6 @@
 """
 Bot_Fucker — Stats Tracker
-A NoX Development Tool
+A Nukers Territory Tool
 """
 
 
