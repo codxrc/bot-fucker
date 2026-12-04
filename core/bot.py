@@ -1,6 +1,6 @@
 """
 Bot_Fucker — Bot Client
-A NoX Development Tool
+Rc Tool
 Discord client with ready-event gating for the interactive menu.
 """
 
