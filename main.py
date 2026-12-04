@@ -2,7 +2,7 @@
 ╔══════════════════════════════════════════════════╗
 ║              B O T _ F U C K E R                 ║
 ║     Automatic Server Pruner & Leaver Tool        ║
-║            v1.0 — NoX Development                ║
+║            v1.0 — Nukers Territory by Rc         ║
 ╚══════════════════════════════════════════════════╝
 
 Usage:
