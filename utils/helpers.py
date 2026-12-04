@@ -1,6 +1,6 @@
 """
 Bot_Fucker — Helpers
-A NoX Development Tool
+A Nukers Territory Tool
 """
 
 import discord
