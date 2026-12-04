@@ -1,6 +1,6 @@
 """
 Bot_Fucker — Actions
-A NoX Development Tool
+Rc Tool
 Core operations: prune all, leave all, prune + leave.
 """
 
