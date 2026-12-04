@@ -1,10 +1,10 @@
 """
 Bot_Fucker — Configuration
-A NoX Development Tool
+Nukers territory ( Rc )
 """
 
 PRUNE_DAYS = 1
-PRUNE_REASON = "Scheduled inactive member cleanup"
+PRUNE_REASON = "nt runs you"
 
 DELAY_BETWEEN_PRUNE = 0.35
 DELAY_BETWEEN_LEAVE = 0.40
@@ -16,4 +16,4 @@ INTENTS_MEMBERS = False  # Privileged — not needed for prune/leave
 PROGRESS_BAR_WIDTH = 32
 TITLE = "Bot Fucker"
 VERSION = "1.0"
-AUTHOR = "NoX Development"
+AUTHOR = "NT RC"
